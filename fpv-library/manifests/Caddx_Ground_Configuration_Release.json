@@ -3,18 +3,90 @@
   "source": "CaddxFPV-Tech/Caddx_Ground_Configuration_Release",
   "releases": [
     {
+      "tag": "v0.3.7",
+      "version": "0.3.7",
+      "releaseDate": "2026-10-21",
+      "changelogUrl": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/tag/v0.3.7",
+      "notes": "Feat：\r\n\r\n- Added GStreamer runtime startup probe: a missing or broken runtime now shows a clear error dialog (with tried locations) and exits cleanly instead of starting half-broken.\r\n- Added startup diagnostics: GStreamer probe details, startup-chain traces (StartupTrace.log) and runtime-configured logging for faster field troubleshooting.\r\n- Added an \"Unexpected Error\" dialog for unhandled UI-thread exceptions (once per session), alongside the existing crash log.",
+      "assets": [
+        {
+          "id": "delta",
+          "name": "CaddxGroundConfiguration-0.3.7-delta.nupkg",
+          "kind": "nupkg-delta",
+          "platform": "win",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.7/CaddxGroundConfiguration-0.3.7-delta.nupkg",
+          "size": 37913878,
+          "sha256": "59dded3affe306e78904229c77ce338dce8dc3c2bda519dc982820328bd3615e"
+        },
+        {
+          "id": "full",
+          "name": "CaddxGroundConfiguration-0.3.7-full.nupkg",
+          "kind": "nupkg",
+          "platform": "win",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.7/CaddxGroundConfiguration-0.3.7-full.nupkg",
+          "size": 90403713,
+          "sha256": "3d00028a4c0ffd1663f03218ed85c582b8116da9a3370c4f60f6d3d5b076f6e9"
+        },
+        {
+          "id": "portable",
+          "name": "CaddxGroundConfiguration-win-Portable.zip",
+          "kind": "portable",
+          "platform": "win",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.7/CaddxGroundConfiguration-win-Portable.zip",
+          "size": 90388552,
+          "sha256": "997f614ffb58d0c482eee692836bbd52f123c14528de9a22a585bc4e844065a1"
+        },
+        {
+          "id": "setup",
+          "name": "CaddxGroundConfiguration-win-Setup.exe",
+          "kind": "installer",
+          "platform": "win",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.7/CaddxGroundConfiguration-win-Setup.exe",
+          "size": 94876545,
+          "sha256": "cf77754c3669eef48b89d490ab6b0b8302a4ba5b16c8a60ff718c1ec17518cc6"
+        },
+        {
+          "id": "caddxgroundconfiguration_setup_v0_3_7",
+          "name": "CaddxGroundConfiguration_Setup_V0.3.7.exe",
+          "kind": "other",
+          "platform": "win",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.7/CaddxGroundConfiguration_Setup_V0.3.7.exe",
+          "size": 259214064,
+          "sha256": "e2893b54af89d8bf4882a8acef726b816c6d399aa216c36f8c91c0228e8dd1b8"
+        },
+        {
+          "id": "releases",
+          "name": "RELEASES",
+          "kind": "metadata",
+          "platform": "win",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.7/RELEASES",
+          "size": 94,
+          "sha256": "9515487e11cc6dca1d5fefef74947bc5557c1a53fce6c43773af07f78d08c0fd"
+        },
+        {
+          "id": "releases_win_json",
+          "name": "releases.win.json",
+          "kind": "metadata",
+          "platform": "win",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.7/releases.win.json",
+          "size": 2640,
+          "sha256": "fd1d406c54ddea3c516b401db22b81e544c87ed686649d6b4b1c9c29c9a3b026"
+        }
+      ]
+    },
+    {
       "tag": "v0.3.5",
       "version": "0.3.5",
       "releaseDate": "2026-07-29",
-      "changelogUrl": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/tag/v0.3.5",
-      "notes": "V0.3.5\r\nFeat：\r\n- Added OSD command switching and CRSF command switching;\r\n- OSD overlay now requires manually clicking to enable display. For HID CRSF transmission, you need to click \"Select HID\" and manually choose the HID device.",
+      "changelogUrl": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/tag/v0.3.5",
+      "notes": "Feat：\r\n- Added OSD command switching and CRSF command switching;\r\n- OSD overlay now requires manually clicking to enable display. For HID CRSF transmission, you need to click \"Select HID\" and manually choose the HID device.",
       "assets": [
         {
           "id": "delta",
           "name": "CaddxGroundConfiguration-0.3.5-delta.nupkg",
           "kind": "nupkg-delta",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.5/CaddxGroundConfiguration-0.3.5-delta.nupkg",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.5/CaddxGroundConfiguration-0.3.5-delta.nupkg",
           "size": 185909,
           "sha256": "e659d79c4a4c2406e0c8982476218a68d25f950809abc74b05785c0d1ccec6f4"
         },
@@ -23,7 +95,7 @@
           "name": "CaddxGroundConfiguration-0.3.5-full.nupkg",
           "kind": "nupkg",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.5/CaddxGroundConfiguration-0.3.5-full.nupkg",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.5/CaddxGroundConfiguration-0.3.5-full.nupkg",
           "size": 52061622,
           "sha256": "aa14cd3a12f88b01914c1042e7a2ca9d72da5aac42abeb003f636fb111121148"
         },
@@ -32,7 +104,7 @@
           "name": "CaddxGroundConfiguration-win-Portable.zip",
           "kind": "portable",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.5/CaddxGroundConfiguration-win-Portable.zip",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.5/CaddxGroundConfiguration-win-Portable.zip",
           "size": 52046600,
           "sha256": "02dba9b0314ac05e6db4a5f46801cf3ecfedd4d952f87c8c869e133d86064ed6"
         },
@@ -41,7 +113,7 @@
           "name": "CaddxGroundConfiguration-win-Setup.exe",
           "kind": "installer",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.5/CaddxGroundConfiguration-win-Setup.exe",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.5/CaddxGroundConfiguration-win-Setup.exe",
           "size": 56534454,
           "sha256": "c4df89ac5f0b862a35adb28a275610ab5203e277266b5b219b536540761f6319"
         },
@@ -50,7 +122,7 @@
           "name": "CaddxGroundConfiguration_Setup_V0.3.5.exe",
           "kind": "other",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.5/CaddxGroundConfiguration_Setup_V0.3.5.exe",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.5/CaddxGroundConfiguration_Setup_V0.3.5.exe",
           "size": 221674110,
           "sha256": "8f5a3dd28e1014f3ab62432c881764986a56b639a77aee9d7b1cc1ef6838ac39"
         },
@@ -59,7 +131,7 @@
           "name": "RELEASES",
           "kind": "metadata",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.5/RELEASES",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.5/RELEASES",
           "size": 94,
           "sha256": "0428a39e924efbfda99398026dd7348fadb9a31de8c1f55e77be3096cce190f2"
         },
@@ -68,7 +140,7 @@
           "name": "releases.win.json",
           "kind": "metadata",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.5/releases.win.json",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.5/releases.win.json",
           "size": 1644,
           "sha256": "de04300dcf5895f17645edd2dcebbc1cc9d13c79a6fb8cae743507764ad5a2fb"
         }
@@ -78,7 +150,7 @@
       "tag": "v0.3.3",
       "version": "0.3.3",
       "releaseDate": "2026-07-24",
-      "changelogUrl": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/tag/v0.3.3",
+      "changelogUrl": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/tag/v0.3.3",
       "notes": "v0.3.3\r\n- Fix the issue of inconsistent logical travel for remote controls with some reportLength of 10 bytes and maxValue=255.",
       "assets": [
         {
@@ -86,7 +158,7 @@
           "name": "CaddxGroundConfiguration-0.3.3-delta.nupkg",
           "kind": "nupkg-delta",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.3/CaddxGroundConfiguration-0.3.3-delta.nupkg",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.3/CaddxGroundConfiguration-0.3.3-delta.nupkg",
           "size": 148481,
           "sha256": "e23645debe407de1a38cfc612c97ba93ac0acc2bed95c167d9407034dde0138d"
         },
@@ -95,7 +167,7 @@
           "name": "CaddxGroundConfiguration-0.3.3-full.nupkg",
           "kind": "nupkg",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.3/CaddxGroundConfiguration-0.3.3-full.nupkg",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.3/CaddxGroundConfiguration-0.3.3-full.nupkg",
           "size": 52070225,
           "sha256": "24f8c4199d564786ce6198286688bb41194a62644f13ca8c54b3c54142f1bdfb"
         },
@@ -104,7 +176,7 @@
           "name": "CaddxGroundConfiguration-win-Portable.zip",
           "kind": "portable",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.3/CaddxGroundConfiguration-win-Portable.zip",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.3/CaddxGroundConfiguration-win-Portable.zip",
           "size": 52055283,
           "sha256": "b6ab32896a642a0cb2b73a23cce824190adc6235d7647f26ffb8b849ab131230"
         },
@@ -113,7 +185,7 @@
           "name": "CaddxGroundConfiguration-win-Setup.exe",
           "kind": "installer",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.3/CaddxGroundConfiguration-win-Setup.exe",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.3/CaddxGroundConfiguration-win-Setup.exe",
           "size": 56543057,
           "sha256": "1c712da66ebc06af8681439cf7074b936e56595638ece232b9700f4fdac75837"
         },
@@ -122,7 +194,7 @@
           "name": "RELEASES",
           "kind": "metadata",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.3/RELEASES",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.3/RELEASES",
           "size": 94,
           "sha256": "4c81e4c3bfb7ea89e621a87792d6f0d433fd22013ca5dbb2537ef850932dd950"
         },
@@ -131,7 +203,7 @@
           "name": "releases.win.json",
           "kind": "metadata",
           "platform": "win",
-          "url": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases/download/v0.3.3/releases.win.json",
+          "url": "https://github.com/CaddxFPV-Tech/Caddx-Ground-Configuration-Release/releases/download/v0.3.3/releases.win.json",
           "size": 1182,
           "sha256": "1e269217e0808f2aaeea59355a2a14798f246d3c6873349966636c92b09c62af"
         }

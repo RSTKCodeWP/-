@@ -1,14 +1,19 @@
 {
   "source": "CaddxFPV-Tech/Caddx_Ground_Configuration_Release",
-  "lastChecked": "2026-09-07T11:44:59+00:00",
-  "latestTag": "v0.3.5",
-  "releaseCount": 2,
+  "lastChecked": "2026-12-11T23:39:59+00:00",
+  "latestTag": "v0.3.7",
+  "releaseCount": 3,
   "releasesUrl": "https://github.com/CaddxFPV-Tech/Caddx_Ground_Configuration_Release/releases",
   "manifestPath": "fpv-library/manifests/Caddx_Ground_Configuration_Release.json",
   "downloadDir": "fpv-library/ground-config",
   "manifestUpdated": true,
   "downloaded": false,
   "history": [
+    {
+      "at": "2026-12-11T23:39:59+00:00",
+      "latestTag": "v0.3.7",
+      "releaseCount": 3
+    },
     {
       "at": "2026-09-07T11:44:59+00:00",
       "latestTag": "v0.3.5",
