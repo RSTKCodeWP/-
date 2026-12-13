@@ -1,19 +1,23 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-12 00:15 UTC
+Updated: 2026-12-13 21:49 UTC
 
 ## Interesting (auto-flagged)
 
 | Source | Verdict | Score | Categories | Why |
 |--------|---------|-------|------------|-----|
 | [rubenCodeforges/ardudeck](https://github.com/rubenCodeforges/ardudeck) | keep | 24.2 | gcs, osd, fc, tools | One GCS to rule them all. ArduPilot, Betaflight, iNav - all  |
+| [Prateek-elec/custom-flight-controller-pcb](https://github.com/Prateek-elec/custom-flight-controller-pcb) | keep | 21.0 | osd, fc | STM32F405 drone flight controller PCB in KiCad: ICM-42688-P  |
 | [DroneBridge/DroneBridge](https://github.com/DroneBridge/DroneBridge) | keep | 20.4 | gcs, link, osd, fc | DroneBridge is a system based on the WifiBroadcast approach. |
 | [gamolin8v/drone-vio-bridge](https://github.com/gamolin8v/drone-vio-bridge) | keep | 19.9 | bridge, fiber, osd, fc | GPS-free indoor flight on Raspberry Pi 5 — VIO bridge for Ar |
+| [Prateek-elec/elrs-receiver-pcb](https://github.com/Prateek-elec/elrs-receiver-pcb) | keep | 18.6 | link, radio, fc, elrs | ExpressLRS (ELRS) 2.4 GHz receiver PCB for FPV drones and RC |
+| [Battingchart300/ai-for-drone-pcbs-design-skill-addon](https://github.com/Battingchart300/ai-for-drone-pcbs-design-skill-addon) | keep | 18.3 | fc, ai | Addon to ai-pcb-design-skill for civil FPV drone electronics |
 | [altnautica/ADOSMissionControl](https://github.com/altnautica/ADOSMissionControl) | keep | 18.2 | gcs, fc | Open-source web-based Ground Control Station for autonomous  |
 | [qqqlab/madflight](https://github.com/qqqlab/madflight) | keep | 18.2 | fc | Flight Controller for ESP32 / Raspberry Pico / STM32 |
 | [Xarin94/Corv-GCS](https://github.com/Xarin94/Corv-GCS) | keep | 18.2 | gcs, fc, tools, ai | 3D ground control station for ArduPilot (Copter, Plane, Rove |
 | [DroidDrone/DroidDrone](https://github.com/DroidDrone/DroidDrone) | keep | 18.0 | fc | Control your drone over the internet |
 | [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) | keep | 17.2 | gcs, link, fc, tools | Open-source ground control station for ArduPilot and PX4, a  |
+| [JohnGahagan/fpv-devkit](https://github.com/JohnGahagan/fpv-devkit) | keep | 16.8 | radio, fc, elrs | Learning log for the open-source FPV flight stack: Betafligh |
 | [altnautica/ADOSMissionControlGCS](https://github.com/altnautica/ADOSMissionControlGCS) | keep | 16.7 | gcs, fc | ADOS Mission Control: open-source ground control station for |
 | [OpenIPC/msposd](https://github.com/OpenIPC/msposd) | keep | 16.5 | osd, fc, openipc | OpenIPC implementation of MSP Displayport OSD for INAV/Betaf |
 | [0nskal/WorkspaceFPV](https://github.com/0nskal/WorkspaceFPV) | keep | 15.8 | radio, fc, elrs, tools, ai | X-ray your drone: free Betaflight configurator with an AI as |
@@ -27,6 +31,8 @@ Updated: 2026-12-12 00:15 UTC
 | [Li-T-1025/ardudeck](https://github.com/Li-T-1025/ardudeck) | keep | 14.8 | gcs, osd, fc, tools | One GCS to rule them all. ArduPilot, Betaflight, iNav - all  |
 | [brendan779/ardudeck](https://github.com/brendan779/ardudeck) | keep | 14.8 | gcs, osd, fc, tools | One GCS to rule them all. ArduPilot, Betaflight, iNav - all  |
 | [xznhj8129/ardudeck](https://github.com/xznhj8129/ardudeck) | keep | 14.8 | gcs, osd, fc, tools | One GCS to rule them all. ArduPilot, Betaflight, iNav - all  |
+| [SchoepsLabs/webserial-android](https://github.com/SchoepsLabs/webserial-android) | keep | 14.8 | bridge, fc, elrs, tools | Web Serial and WebUSB for Android — one USB bridge for every |
+| [RiteshKumarRay/ardudeck](https://github.com/RiteshKumarRay/ardudeck) | keep | 14.8 | gcs, osd, fc, tools | One GCS to rule them all. ArduPilot, Betaflight, iNav - all  |
 | [M-BSquared/CorvusGCS](https://github.com/M-BSquared/CorvusGCS) | keep | 14.7 | gcs, fc, tools | Offline-first ground control station for PX4 autonomous airc |
 | [kolabuzlu/MavGCS-Android](https://github.com/kolabuzlu/MavGCS-Android) | keep | 14.7 | gcs, link, fc | MavGCS Android - Ground Control Station for MAVLink |
 | [wkumik/Digital-FPV-OSD-Tool](https://github.com/wkumik/Digital-FPV-OSD-Tool) | keep | 14.5 | osd, fc | MSP-OSD overlay tool for FPV DVR video — Betaflight / INAV / |
@@ -34,6 +40,7 @@ Updated: 2026-12-12 00:15 UTC
 | [alexricardo02/DIY-Drone-Project](https://github.com/alexricardo02/DIY-Drone-Project) | keep | 14.5 | fc | DIY quadcopter build combining a Pixhawk flight controller,  |
 | [rizwanuddin/drone-companion](https://github.com/rizwanuddin/drone-companion) | keep | 14.5 | fc, tools | C++ companion-computer software for an ArduPilot quadcopter: |
 | [aGGreSSiv/elrs-aircraft-tracker](https://github.com/aGGreSSiv/elrs-aircraft-tracker) | keep | 14.4 | link, radio, fc, elrs | Points to your RC plane: ESP32 tracker using ExpressLRS Back |
+| [EdenBn/QuadDeck](https://github.com/EdenBn/QuadDeck) | keep | 14.4 | radio, fc, elrs | Full-screen EdgeTX widget for FPV: flight dashboard, arm rea |
 | [vkopitsa/vtx_emulator](https://github.com/vkopitsa/vtx_emulator) | keep | 14.3 | fc, tools | A Python-based emulator for Video Transmitter (VTX) devices  |
 | [judahpaul16/canarygc](https://github.com/judahpaul16/canarygc) | keep | 14.2 | gcs, osd, fc, tools | A web-based ground control station (GCS) for remote autopilo |
 | [alireza787b/mavlink-anywhere](https://github.com/alireza787b/mavlink-anywhere) | keep | 14.2 | gcs, link, bridge, fc | Portable MAVLink routing and telemetry dashboard for compani |
@@ -42,6 +49,7 @@ Updated: 2026-12-12 00:15 UTC
 | [Pratyush150/px4-mavlink-companion](https://github.com/Pratyush150/px4-mavlink-companion) | keep | 14.0 | bridge, fc | MAVLink bridge between a flight controller and a companion c |
 | [kami4ka/FPVault](https://github.com/kami4ka/FPVault) | keep | 14.0 | fc | Open-source crash-safe onboard DVR for analog FPV — auto-rec |
 | [dimaseres-web/fpv-osd](https://github.com/dimaseres-web/fpv-osd) | keep | 14.0 | osd, fc, ai | AI object detection + FPV OSD + radio target lock on a Raspb |
+| [Ohminecraft/ProjectWindburst](https://github.com/Ohminecraft/ProjectWindburst) | keep | 14.0 | fc | FPV + NAV Flight Controller for ESP32 (STM32) based on Betaf |
 | [b14ckyy/Kite-GC](https://github.com/b14ckyy/Kite-GC) | keep | 13.9 | gcs, osd, fc | Kite Ground Control (Kite GC) is a modern, cross-platform gr |
 | [alexbezu/goosd](https://github.com/alexbezu/goosd) | keep | 13.8 | osd, fc | FPV OSD HUD overlay GUI for INAV/Betaflight/ArduPilot over M |
 | [raydeoliveira/flightmortem](https://github.com/raydeoliveira/flightmortem) | keep | 13.7 | fc, ai | Drone flight log analyzer & MCP server for ArduPilot .bin, P |
@@ -57,15 +65,7 @@ Updated: 2026-12-12 00:15 UTC
 | [GearUp-Company/AirBrainH743](https://github.com/GearUp-Company/AirBrainH743) | keep | 13.2 | fc | GearUp AirBrain H743 flight controller. Firmware, datasheet, |
 | [salehali22/SAL-FC](https://github.com/salehali22/SAL-FC) | keep | 13.2 | fc, tools | SAL-FC: Open-source Modular STM32H743 Flight Controller |
 | [Traiserdinger/ESP-FC-F450-Quadcopter](https://github.com/Traiserdinger/ESP-FC-F450-Quadcopter) | keep | 13.2 | fiber, fc | From-scratch flight controller firmware in C/C++ for an ESP3 |
-| [rafikli/whoopsie-daisy](https://github.com/rafikli/whoopsie-daisy) | keep | 13.1 | radio, elrs | A Flipper-style telemetry dashboard for EdgeTX B&W radios (1 |
-| [50UR4V/ue-protocol](https://github.com/50UR4V/ue-protocol) | keep | 13.1 | radio, elrs | Open radio↔phone link protocol for EdgeTX companions — spec  |
-| [juricabi/edgetx-flight-log](https://github.com/juricabi/edgetx-flight-log) | keep | 13.1 | radio, elrs | Read your EdgeTX flight logs on the radio: summary, graphs,  |
-| [juricabi/sticktime](https://github.com/juricabi/sticktime) | keep | 13.0 | bridge, radio, fc, tools, ai | StickTime: a real 3D FPV quad simulator that runs on your Ed |
-| [josete734/cometa](https://github.com/josete734/cometa) | keep | 13.0 | gcs, radio, fc, elrs, ai | Open-source drone ground station for Windows PCs and handhel |
-| [RotorLabApp/rotorlab-relay-pi](https://github.com/RotorLabApp/rotorlab-relay-pi) | keep | 13.0 | bridge, fc | One-script Raspberry Pi setup for RotorLab live telemetry: m |
-| [Butterflight-Configurator-FPV-Tuning/Butterflight-Configurator](https://github.com/Butterflight-Configurator-FPV-Tuning/Butterflight-Configurator) | keep | 12.8 | link, osd, fc, tools | Butterflight Configurator is a flight controller interface b |
-| [aditya8281/jetson-autonomous-drone](https://github.com/aditya8281/jetson-autonomous-drone) | keep | 12.7 | fc, tools | Autonomous UAV companion-computer pipeline using NVIDIA Jets |
-| [nomar2/Tower](https://github.com/nomar2/Tower) | keep | 12.7 | gcs, fc | Tower GCS - Android ground control station for ArduPilot dro |
+| [MaxonT/top-flying-car-open-source](https://github.com/MaxonT/top-flying-car-open-source) | keep | 13.2 | fc, tools | Open-source tools for flying cars, eVTOL and drones: flight  |
 
 ## Watch list (weak hook — review manually)
 
