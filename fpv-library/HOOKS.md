@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-13 21:49 UTC
+Updated: 2026-12-15 01:39 UTC
 
 ## Interesting (auto-flagged)
 
@@ -50,6 +50,7 @@ Updated: 2026-12-13 21:49 UTC
 | [kami4ka/FPVault](https://github.com/kami4ka/FPVault) | keep | 14.0 | fc | Open-source crash-safe onboard DVR for analog FPV — auto-rec |
 | [dimaseres-web/fpv-osd](https://github.com/dimaseres-web/fpv-osd) | keep | 14.0 | osd, fc, ai | AI object detection + FPV OSD + radio target lock on a Raspb |
 | [Ohminecraft/ProjectWindburst](https://github.com/Ohminecraft/ProjectWindburst) | keep | 14.0 | fc | FPV + NAV Flight Controller for ESP32 (STM32) based on Betaf |
+| [SchoepsLabs/UplinkArke](https://github.com/SchoepsLabs/UplinkArke) | keep | 14.0 | fc, elrs, tools | UplinkArke (formerly WebSerial USB) brings Web Serial and We |
 | [b14ckyy/Kite-GC](https://github.com/b14ckyy/Kite-GC) | keep | 13.9 | gcs, osd, fc | Kite Ground Control (Kite GC) is a modern, cross-platform gr |
 | [alexbezu/goosd](https://github.com/alexbezu/goosd) | keep | 13.8 | osd, fc | FPV OSD HUD overlay GUI for INAV/Betaflight/ArduPilot over M |
 | [raydeoliveira/flightmortem](https://github.com/raydeoliveira/flightmortem) | keep | 13.7 | fc, ai | Drone flight log analyzer & MCP server for ArduPilot .bin, P |
@@ -60,12 +61,11 @@ Updated: 2026-12-13 21:49 UTC
 | [flyspark015/FlySpark](https://github.com/flyspark015/FlySpark) | keep | 13.5 | fc | ⚡ FlySpark flight controllers, ESCs & firmware — Betaflight, |
 | [DroneBridge/ESP32](https://github.com/DroneBridge/ESP32) | keep | 13.4 | gcs, link, osd, fc | DroneBridge for ESP32. A secure & transparent telemetry link |
 | [Saqoosha/HDZap](https://github.com/Saqoosha/HDZap) | keep | 13.4 | bridge, radio, osd, elrs, goggles, tools | FPV lap timer for HDZero goggles — iPhone (SwiftUI) → BLE →  |
+| [ninja1708/LabTimeOSD](https://github.com/ninja1708/LabTimeOSD) | keep | 13.4 | radio, osd, fc, elrs, tools | FPV lap timer: two-board ESP32-C5 gate -> ELRS backpack -> E |
 | [AdvaitBothe1105/VyomGarud_GCS](https://github.com/AdvaitBothe1105/VyomGarud_GCS) | keep | 13.3 | gcs, bridge, fc, tools | A full-stack MAVLink-based Ground Control Station (GCS) that |
 | [pokrc/POKRION-Speed-Drone](https://github.com/pokrc/POKRION-Speed-Drone) | keep | 13.2 | link, fc | Open high-speed micro quadcopter R&D platform with printable |
 | [GearUp-Company/AirBrainH743](https://github.com/GearUp-Company/AirBrainH743) | keep | 13.2 | fc | GearUp AirBrain H743 flight controller. Firmware, datasheet, |
 | [salehali22/SAL-FC](https://github.com/salehali22/SAL-FC) | keep | 13.2 | fc, tools | SAL-FC: Open-source Modular STM32H743 Flight Controller |
-| [Traiserdinger/ESP-FC-F450-Quadcopter](https://github.com/Traiserdinger/ESP-FC-F450-Quadcopter) | keep | 13.2 | fiber, fc | From-scratch flight controller firmware in C/C++ for an ESP3 |
-| [MaxonT/top-flying-car-open-source](https://github.com/MaxonT/top-flying-car-open-source) | keep | 13.2 | fc, tools | Open-source tools for flying cars, eVTOL and drones: flight  |
 
 ## Watch list (weak hook — review manually)
 
@@ -75,6 +75,13 @@ Updated: 2026-12-13 21:49 UTC
 | [amidzic1/drone-tracking-system](https://github.com/amidzic1/drone-tracking-system) | 3.9 | weak-hook |
 | [1Px-Vision/UWB-Drone-Nav](https://github.com/1Px-Vision/UWB-Drone-Nav) | 3.9 | weak-hook |
 | [narimonjonmurodov/siyi-zr10-gimbal-station](https://github.com/narimonjonmurodov/siyi-zr10-gimbal-station) | 3.9 | weak-hook |
+| [Mattbusel/remoteid-esp32](https://github.com/Mattbusel/remoteid-esp32) | 3.9 | weak-hook |
+| [Mattbusel/remoteid-web](https://github.com/Mattbusel/remoteid-web) | 3.9 | weak-hook |
+| [Mattbusel/remoteid-demo](https://github.com/Mattbusel/remoteid-demo) | 3.9 | weak-hook |
+| [Mattbusel/wireshark-remoteid](https://github.com/Mattbusel/wireshark-remoteid) | 3.9 | weak-hook |
+| [Mattbusel/remoteid-scenario](https://github.com/Mattbusel/remoteid-scenario) | 3.9 | weak-hook |
+| [Mattbusel/remoteid-sentinel](https://github.com/Mattbusel/remoteid-sentinel) | 3.9 | weak-hook |
+| [Mattbusel/remoteid](https://github.com/Mattbusel/remoteid) | 3.9 | weak-hook |
 | [cyrilknops/ez-wifibroadcast-osd-mah](https://github.com/cyrilknops/ez-wifibroadcast-osd-mah) | 3.8 | weak-hook |
 | [Kristians2324/MavLink-Bridge](https://github.com/Kristians2324/MavLink-Bridge) | 3.8 | weak-hook |
 | [gedxxe/AutonomousDrone](https://github.com/gedxxe/AutonomousDrone) | 3.8 | weak-hook |
@@ -104,10 +111,3 @@ Updated: 2026-12-13 21:49 UTC
 | [parabolica-git/Parabolica-FPV-ROI-Calculator](https://github.com/parabolica-git/Parabolica-FPV-ROI-Calculator) | 3.8 | weak-hook |
 | [kolumb369/calculator.fpv](https://github.com/kolumb369/calculator.fpv) | 3.8 | weak-hook |
 | [theetnarosso/range-calculator](https://github.com/theetnarosso/range-calculator) | 3.8 | weak-hook |
-| [yekta/battery-pack-heat-shrink-calculator](https://github.com/yekta/battery-pack-heat-shrink-calculator) | 3.8 | weak-hook |
-| [nerdCopter/motorMixerCalc](https://github.com/nerdCopter/motorMixerCalc) | 3.8 | weak-hook |
-| [Wild-FPV/motor-volume-calculator-web](https://github.com/Wild-FPV/motor-volume-calculator-web) | 3.8 | weak-hook |
-| [karl03/efficiency-calc](https://github.com/karl03/efficiency-calc) | 3.8 | weak-hook |
-| [carlo-abalos/react-fpv-build-calc](https://github.com/carlo-abalos/react-fpv-build-calc) | 3.8 | weak-hook |
-| [texas112/IMD](https://github.com/texas112/IMD) | 3.8 | weak-hook |
-| [godstargod/inav-osd](https://github.com/godstargod/inav-osd) | 3.8 | weak-hook |
