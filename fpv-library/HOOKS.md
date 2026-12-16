@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-15 01:39 UTC
+Updated: 2026-12-16 02:48 UTC
 
 ## Interesting (auto-flagged)
 
@@ -63,9 +63,9 @@ Updated: 2026-12-15 01:39 UTC
 | [Saqoosha/HDZap](https://github.com/Saqoosha/HDZap) | keep | 13.4 | bridge, radio, osd, elrs, goggles, tools | FPV lap timer for HDZero goggles — iPhone (SwiftUI) → BLE →  |
 | [ninja1708/LabTimeOSD](https://github.com/ninja1708/LabTimeOSD) | keep | 13.4 | radio, osd, fc, elrs, tools | FPV lap timer: two-board ESP32-C5 gate -> ELRS backpack -> E |
 | [AdvaitBothe1105/VyomGarud_GCS](https://github.com/AdvaitBothe1105/VyomGarud_GCS) | keep | 13.3 | gcs, bridge, fc, tools | A full-stack MAVLink-based Ground Control Station (GCS) that |
+| [MrScothh/edgetx-log-studio](https://github.com/MrScothh/edgetx-log-studio) | keep | 13.3 | radio, fc, elrs | Offline viewer for EdgeTX/OpenTX radio telemetry logs (.csv) |
 | [pokrc/POKRION-Speed-Drone](https://github.com/pokrc/POKRION-Speed-Drone) | keep | 13.2 | link, fc | Open high-speed micro quadcopter R&D platform with printable |
 | [GearUp-Company/AirBrainH743](https://github.com/GearUp-Company/AirBrainH743) | keep | 13.2 | fc | GearUp AirBrain H743 flight controller. Firmware, datasheet, |
-| [salehali22/SAL-FC](https://github.com/salehali22/SAL-FC) | keep | 13.2 | fc, tools | SAL-FC: Open-source Modular STM32H743 Flight Controller |
 
 ## Watch list (weak hook — review manually)
 
@@ -82,6 +82,7 @@ Updated: 2026-12-15 01:39 UTC
 | [Mattbusel/remoteid-scenario](https://github.com/Mattbusel/remoteid-scenario) | 3.9 | weak-hook |
 | [Mattbusel/remoteid-sentinel](https://github.com/Mattbusel/remoteid-sentinel) | 3.9 | weak-hook |
 | [Mattbusel/remoteid](https://github.com/Mattbusel/remoteid) | 3.9 | weak-hook |
+| [FYP-UAV-ENTC-22/castor-localization](https://github.com/FYP-UAV-ENTC-22/castor-localization) | 3.9 | weak-hook |
 | [cyrilknops/ez-wifibroadcast-osd-mah](https://github.com/cyrilknops/ez-wifibroadcast-osd-mah) | 3.8 | weak-hook |
 | [Kristians2324/MavLink-Bridge](https://github.com/Kristians2324/MavLink-Bridge) | 3.8 | weak-hook |
 | [gedxxe/AutonomousDrone](https://github.com/gedxxe/AutonomousDrone) | 3.8 | weak-hook |
@@ -110,4 +111,3 @@ Updated: 2026-12-15 01:39 UTC
 | [MotobuChasi/MotobuChasi-AMI-FPV-1S-Build-calculator--on-main](https://github.com/MotobuChasi/MotobuChasi-AMI-FPV-1S-Build-calculator--on-main) | 3.8 | weak-hook |
 | [parabolica-git/Parabolica-FPV-ROI-Calculator](https://github.com/parabolica-git/Parabolica-FPV-ROI-Calculator) | 3.8 | weak-hook |
 | [kolumb369/calculator.fpv](https://github.com/kolumb369/calculator.fpv) | 3.8 | weak-hook |
-| [theetnarosso/range-calculator](https://github.com/theetnarosso/range-calculator) | 3.8 | weak-hook |
