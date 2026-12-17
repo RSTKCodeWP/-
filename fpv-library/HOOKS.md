@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-16 02:48 UTC
+Updated: 2026-12-17 13:59 UTC
 
 ## Interesting (auto-flagged)
 
@@ -53,6 +53,7 @@ Updated: 2026-12-16 02:48 UTC
 | [SchoepsLabs/UplinkArke](https://github.com/SchoepsLabs/UplinkArke) | keep | 14.0 | fc, elrs, tools | UplinkArke (formerly WebSerial USB) brings Web Serial and We |
 | [b14ckyy/Kite-GC](https://github.com/b14ckyy/Kite-GC) | keep | 13.9 | gcs, osd, fc | Kite Ground Control (Kite GC) is a modern, cross-platform gr |
 | [alexbezu/goosd](https://github.com/alexbezu/goosd) | keep | 13.8 | osd, fc | FPV OSD HUD overlay GUI for INAV/Betaflight/ArduPilot over M |
+| [Cimos/fc-telem](https://github.com/Cimos/fc-telem) | keep | 13.8 | radio, fc, elrs | EdgeTX telemetry screen for 128x64 radios: INAV, Betaflight  |
 | [raydeoliveira/flightmortem](https://github.com/raydeoliveira/flightmortem) | keep | 13.7 | fc, ai | Drone flight log analyzer & MCP server for ArduPilot .bin, P |
 | [kolabuzlu/MavGCS](https://github.com/kolabuzlu/MavGCS) | keep | 13.7 | gcs, link, fc | MavGCS - Ground Control Station for MAVLink |
 | [50UR4V/edgetx-ue](https://github.com/50UR4V/edgetx-ue) | keep | 13.6 | radio, osd, elrs | UltraEdge firmware v1.3.1 is ready for 56 EdgeTX radios. Edg |
@@ -65,7 +66,6 @@ Updated: 2026-12-16 02:48 UTC
 | [AdvaitBothe1105/VyomGarud_GCS](https://github.com/AdvaitBothe1105/VyomGarud_GCS) | keep | 13.3 | gcs, bridge, fc, tools | A full-stack MAVLink-based Ground Control Station (GCS) that |
 | [MrScothh/edgetx-log-studio](https://github.com/MrScothh/edgetx-log-studio) | keep | 13.3 | radio, fc, elrs | Offline viewer for EdgeTX/OpenTX radio telemetry logs (.csv) |
 | [pokrc/POKRION-Speed-Drone](https://github.com/pokrc/POKRION-Speed-Drone) | keep | 13.2 | link, fc | Open high-speed micro quadcopter R&D platform with printable |
-| [GearUp-Company/AirBrainH743](https://github.com/GearUp-Company/AirBrainH743) | keep | 13.2 | fc | GearUp AirBrain H743 flight controller. Firmware, datasheet, |
 
 ## Watch list (weak hook — review manually)
 
@@ -83,6 +83,9 @@ Updated: 2026-12-16 02:48 UTC
 | [Mattbusel/remoteid-sentinel](https://github.com/Mattbusel/remoteid-sentinel) | 3.9 | weak-hook |
 | [Mattbusel/remoteid](https://github.com/Mattbusel/remoteid) | 3.9 | weak-hook |
 | [FYP-UAV-ENTC-22/castor-localization](https://github.com/FYP-UAV-ENTC-22/castor-localization) | 3.9 | weak-hook |
+| [PeterJBurke/RIDM5](https://github.com/PeterJBurke/RIDM5) | 3.9 | weak-hook |
+| [RotorLabApp/rotorlab-design-math](https://github.com/RotorLabApp/rotorlab-design-math) | 3.9 | weak-hook |
+| [sailajasyam/uav-obstacle-avoidance-optical-flow](https://github.com/sailajasyam/uav-obstacle-avoidance-optical-flow) | 3.9 | weak-hook |
 | [cyrilknops/ez-wifibroadcast-osd-mah](https://github.com/cyrilknops/ez-wifibroadcast-osd-mah) | 3.8 | weak-hook |
 | [Kristians2324/MavLink-Bridge](https://github.com/Kristians2324/MavLink-Bridge) | 3.8 | weak-hook |
 | [gedxxe/AutonomousDrone](https://github.com/gedxxe/AutonomousDrone) | 3.8 | weak-hook |
@@ -108,6 +111,3 @@ Updated: 2026-12-16 02:48 UTC
 | [koesan/Python_Dronekit](https://github.com/koesan/Python_Dronekit) | 3.8 | weak-hook |
 | [sashakatne/FV_AHB2APB](https://github.com/sashakatne/FV_AHB2APB) | 3.8 | weak-hook |
 | [ruffner/fpv-truck](https://github.com/ruffner/fpv-truck) | 3.8 | weak-hook |
-| [MotobuChasi/MotobuChasi-AMI-FPV-1S-Build-calculator--on-main](https://github.com/MotobuChasi/MotobuChasi-AMI-FPV-1S-Build-calculator--on-main) | 3.8 | weak-hook |
-| [parabolica-git/Parabolica-FPV-ROI-Calculator](https://github.com/parabolica-git/Parabolica-FPV-ROI-Calculator) | 3.8 | weak-hook |
-| [kolumb369/calculator.fpv](https://github.com/kolumb369/calculator.fpv) | 3.8 | weak-hook |
