@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-19 13:03 UTC
+Updated: 2026-12-20 14:21 UTC
 
 ## Interesting (auto-flagged)
 
