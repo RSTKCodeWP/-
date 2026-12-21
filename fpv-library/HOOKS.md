@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-20 14:21 UTC
+Updated: 2026-12-21 15:14 UTC
 
 ## Interesting (auto-flagged)
 
@@ -20,6 +20,7 @@ Updated: 2026-12-20 14:21 UTC
 | [JohnGahagan/fpv-devkit](https://github.com/JohnGahagan/fpv-devkit) | keep | 16.8 | radio, fc, elrs | Learning log for the open-source FPV flight stack: Betafligh |
 | [altnautica/ADOSMissionControlGCS](https://github.com/altnautica/ADOSMissionControlGCS) | keep | 16.7 | gcs, fc | ADOS Mission Control: open-source ground control station for |
 | [OpenIPC/msposd](https://github.com/OpenIPC/msposd) | keep | 16.5 | osd, fc, openipc | OpenIPC implementation of MSP Displayport OSD for INAV/Betaf |
+| [Grogdunn/kwalksnail-osd](https://github.com/Grogdunn/kwalksnail-osd) | keep | 16.1 | osd, fc, goggles | Walksnail OSD is a desktop app that draws the flight-control |
 | [0nskal/WorkspaceFPV](https://github.com/0nskal/WorkspaceFPV) | keep | 15.8 | radio, fc, elrs, tools, ai | X-ray your drone: free Betaflight configurator with an AI as |
 | [fpv-wtf/msp-osd](https://github.com/fpv-wtf/msp-osd) | keep | 15.5 | osd, fc, goggles | MSP DisplayPort OSD |
 | [chugzb/betaflight-pid-autotuning](https://github.com/chugzb/betaflight-pid-autotuning) | keep | 15.5 | fc | Automatic Betaflight PID tuning from blackbox logs. Upload,  |
@@ -65,7 +66,6 @@ Updated: 2026-12-20 14:21 UTC
 | [ninja1708/LabTimeOSD](https://github.com/ninja1708/LabTimeOSD) | keep | 13.4 | radio, osd, fc, elrs, tools | FPV lap timer: two-board ESP32-C5 gate -> ELRS backpack -> E |
 | [AdvaitBothe1105/VyomGarud_GCS](https://github.com/AdvaitBothe1105/VyomGarud_GCS) | keep | 13.3 | gcs, bridge, fc, tools | A full-stack MAVLink-based Ground Control Station (GCS) that |
 | [MrScothh/edgetx-log-studio](https://github.com/MrScothh/edgetx-log-studio) | keep | 13.3 | radio, fc, elrs | Offline viewer for EdgeTX/OpenTX radio telemetry logs (.csv) |
-| [pokrc/POKRION-Speed-Drone](https://github.com/pokrc/POKRION-Speed-Drone) | keep | 13.2 | link, fc | Open high-speed micro quadcopter R&D platform with printable |
 
 ## Watch list (weak hook — review manually)
 
