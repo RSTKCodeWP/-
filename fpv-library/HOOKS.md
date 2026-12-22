@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-21 15:14 UTC
+Updated: 2026-12-22 15:03 UTC
 
 ## Interesting (auto-flagged)
 
@@ -43,6 +43,7 @@ Updated: 2026-12-21 15:14 UTC
 | [aGGreSSiv/elrs-aircraft-tracker](https://github.com/aGGreSSiv/elrs-aircraft-tracker) | keep | 14.4 | link, radio, fc, elrs | Points to your RC plane: ESP32 tracker using ExpressLRS Back |
 | [EdenBn/QuadDeck](https://github.com/EdenBn/QuadDeck) | keep | 14.4 | radio, fc, elrs | Full-screen EdgeTX widget for FPV: flight dashboard, arm rea |
 | [vkopitsa/vtx_emulator](https://github.com/vkopitsa/vtx_emulator) | keep | 14.3 | fc, tools | A Python-based emulator for Video Transmitter (VTX) devices  |
+| [Over9kfpv/whoopshop](https://github.com/Over9kfpv/whoopshop) | keep | 14.3 | fc, elrs, ai | AI-assisted Tiny Whoop FPV workshop: pure-Python tools to tu |
 | [judahpaul16/canarygc](https://github.com/judahpaul16/canarygc) | keep | 14.2 | gcs, osd, fc, tools | A web-based ground control station (GCS) for remote autopilo |
 | [alireza787b/mavlink-anywhere](https://github.com/alireza787b/mavlink-anywhere) | keep | 14.2 | gcs, link, bridge, fc | Portable MAVLink routing and telemetry dashboard for compani |
 | [EVOLCORE/FalconEye-FPV](https://github.com/EVOLCORE/FalconEye-FPV) | keep | 14.2 | fiber, fc, ai | Autonomous AI FPV Drone System: Edge AI vision (YOLO11/Tenso |
@@ -65,7 +66,6 @@ Updated: 2026-12-21 15:14 UTC
 | [Saqoosha/HDZap](https://github.com/Saqoosha/HDZap) | keep | 13.4 | bridge, radio, osd, elrs, goggles, tools | FPV lap timer for HDZero goggles — iPhone (SwiftUI) → BLE →  |
 | [ninja1708/LabTimeOSD](https://github.com/ninja1708/LabTimeOSD) | keep | 13.4 | radio, osd, fc, elrs, tools | FPV lap timer: two-board ESP32-C5 gate -> ELRS backpack -> E |
 | [AdvaitBothe1105/VyomGarud_GCS](https://github.com/AdvaitBothe1105/VyomGarud_GCS) | keep | 13.3 | gcs, bridge, fc, tools | A full-stack MAVLink-based Ground Control Station (GCS) that |
-| [MrScothh/edgetx-log-studio](https://github.com/MrScothh/edgetx-log-studio) | keep | 13.3 | radio, fc, elrs | Offline viewer for EdgeTX/OpenTX radio telemetry logs (.csv) |
 
 ## Watch list (weak hook — review manually)
 
