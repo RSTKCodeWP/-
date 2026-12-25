@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-22 15:03 UTC
+Updated: 2026-12-25 14:03 UTC
 
 ## Interesting (auto-flagged)
 
@@ -16,6 +16,7 @@ Updated: 2026-12-22 15:03 UTC
 | [qqqlab/madflight](https://github.com/qqqlab/madflight) | keep | 18.2 | fc | Flight Controller for ESP32 / Raspberry Pico / STM32 |
 | [Xarin94/Corv-GCS](https://github.com/Xarin94/Corv-GCS) | keep | 18.2 | gcs, fc, tools, ai | 3D ground control station for ArduPilot (Copter, Plane, Rove |
 | [DroidDrone/DroidDrone](https://github.com/DroidDrone/DroidDrone) | keep | 18.0 | fc | Control your drone over the internet |
+| [pawel-niedzwiecki/3d-printed-fpv-drone-frame](https://github.com/pawel-niedzwiecki/3d-printed-fpv-drone-frame) | keep | 17.5 | radio, fiber, fc, elrs | Fully enclosed 3D printed 2.5 inch FPV drone frame with prop |
 | [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) | keep | 17.2 | gcs, link, fc, tools | Open-source ground control station for ArduPilot and PX4, a  |
 | [JohnGahagan/fpv-devkit](https://github.com/JohnGahagan/fpv-devkit) | keep | 16.8 | radio, fc, elrs | Learning log for the open-source FPV flight stack: Betafligh |
 | [altnautica/ADOSMissionControlGCS](https://github.com/altnautica/ADOSMissionControlGCS) | keep | 16.7 | gcs, fc | ADOS Mission Control: open-source ground control station for |
@@ -65,7 +66,6 @@ Updated: 2026-12-22 15:03 UTC
 | [DroneBridge/ESP32](https://github.com/DroneBridge/ESP32) | keep | 13.4 | gcs, link, osd, fc | DroneBridge for ESP32. A secure & transparent telemetry link |
 | [Saqoosha/HDZap](https://github.com/Saqoosha/HDZap) | keep | 13.4 | bridge, radio, osd, elrs, goggles, tools | FPV lap timer for HDZero goggles — iPhone (SwiftUI) → BLE →  |
 | [ninja1708/LabTimeOSD](https://github.com/ninja1708/LabTimeOSD) | keep | 13.4 | radio, osd, fc, elrs, tools | FPV lap timer: two-board ESP32-C5 gate -> ELRS backpack -> E |
-| [AdvaitBothe1105/VyomGarud_GCS](https://github.com/AdvaitBothe1105/VyomGarud_GCS) | keep | 13.3 | gcs, bridge, fc, tools | A full-stack MAVLink-based Ground Control Station (GCS) that |
 
 ## Watch list (weak hook — review manually)
 
@@ -86,6 +86,7 @@ Updated: 2026-12-22 15:03 UTC
 | [PeterJBurke/RIDM5](https://github.com/PeterJBurke/RIDM5) | 3.9 | weak-hook |
 | [RotorLabApp/rotorlab-design-math](https://github.com/RotorLabApp/rotorlab-design-math) | 3.9 | weak-hook |
 | [sailajasyam/uav-obstacle-avoidance-optical-flow](https://github.com/sailajasyam/uav-obstacle-avoidance-optical-flow) | 3.9 | weak-hook |
+| [ThunderFly-aerospace/TFPROBE01](https://github.com/ThunderFly-aerospace/TFPROBE01) | 3.9 | weak-hook |
 | [cyrilknops/ez-wifibroadcast-osd-mah](https://github.com/cyrilknops/ez-wifibroadcast-osd-mah) | 3.8 | weak-hook |
 | [Kristians2324/MavLink-Bridge](https://github.com/Kristians2324/MavLink-Bridge) | 3.8 | weak-hook |
 | [gedxxe/AutonomousDrone](https://github.com/gedxxe/AutonomousDrone) | 3.8 | weak-hook |
@@ -110,4 +111,3 @@ Updated: 2026-12-22 15:03 UTC
 | [Vaderplayz/3D-Environment-construction-for-PX4-drone-with-2D-lidar-and-obstacle-avoidance](https://github.com/Vaderplayz/3D-Environment-construction-for-PX4-drone-with-2D-lidar-and-obstacle-avoidance) | 3.8 | weak-hook |
 | [koesan/Python_Dronekit](https://github.com/koesan/Python_Dronekit) | 3.8 | weak-hook |
 | [sashakatne/FV_AHB2APB](https://github.com/sashakatne/FV_AHB2APB) | 3.8 | weak-hook |
-| [ruffner/fpv-truck](https://github.com/ruffner/fpv-truck) | 3.8 | weak-hook |
