@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-25 14:03 UTC
+Updated: 2026-12-27 14:13 UTC
 
 ## Interesting (auto-flagged)
 
@@ -48,6 +48,7 @@ Updated: 2026-12-25 14:03 UTC
 | [judahpaul16/canarygc](https://github.com/judahpaul16/canarygc) | keep | 14.2 | gcs, osd, fc, tools | A web-based ground control station (GCS) for remote autopilo |
 | [alireza787b/mavlink-anywhere](https://github.com/alireza787b/mavlink-anywhere) | keep | 14.2 | gcs, link, bridge, fc | Portable MAVLink routing and telemetry dashboard for compani |
 | [EVOLCORE/FalconEye-FPV](https://github.com/EVOLCORE/FalconEye-FPV) | keep | 14.2 | fiber, fc, ai | Autonomous AI FPV Drone System: Edge AI vision (YOLO11/Tenso |
+| [Prateek-elec/will-it-hover](https://github.com/Prateek-elec/will-it-hover) | keep | 14.2 | fc | Pick drone parts in 3D and see if it will hover before you b |
 | [IoT-App-Development-Company/DroneControllerUsing-STM32](https://github.com/IoT-App-Development-Company/DroneControllerUsing-STM32) | keep | 14.0 | fc | A complete open-source FPV drone platform featuring a custom |
 | [Pratyush150/px4-mavlink-companion](https://github.com/Pratyush150/px4-mavlink-companion) | keep | 14.0 | bridge, fc | MAVLink bridge between a flight controller and a companion c |
 | [kami4ka/FPVault](https://github.com/kami4ka/FPVault) | keep | 14.0 | fc | Open-source crash-safe onboard DVR for analog FPV — auto-rec |
@@ -63,9 +64,8 @@ Updated: 2026-12-25 14:03 UTC
 | [SnapDragonfly/jetson-fpv](https://github.com/SnapDragonfly/jetson-fpv) | keep | 13.5 | fc, openipc, ai | First Person View of Flying with jetson |
 | [SebGalina/betaflight-claude-skill](https://github.com/SebGalina/betaflight-claude-skill) | keep | 13.5 | fc, ai | Claude skill for Betaflight: FPV drone configuration, PID tu |
 | [flyspark015/FlySpark](https://github.com/flyspark015/FlySpark) | keep | 13.5 | fc | ⚡ FlySpark flight controllers, ESCs & firmware — Betaflight, |
+| [johnsontylu/PocketAeroTune-Android](https://github.com/johnsontylu/PocketAeroTune-Android) | keep | 13.5 | link, osd, fc | Offline Android companion app for Betaflight Blackbox MSPv2  |
 | [DroneBridge/ESP32](https://github.com/DroneBridge/ESP32) | keep | 13.4 | gcs, link, osd, fc | DroneBridge for ESP32. A secure & transparent telemetry link |
-| [Saqoosha/HDZap](https://github.com/Saqoosha/HDZap) | keep | 13.4 | bridge, radio, osd, elrs, goggles, tools | FPV lap timer for HDZero goggles — iPhone (SwiftUI) → BLE →  |
-| [ninja1708/LabTimeOSD](https://github.com/ninja1708/LabTimeOSD) | keep | 13.4 | radio, osd, fc, elrs, tools | FPV lap timer: two-board ESP32-C5 gate -> ELRS backpack -> E |
 
 ## Watch list (weak hook — review manually)
 
