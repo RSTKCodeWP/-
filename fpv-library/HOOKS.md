@@ -1,6 +1,6 @@
 # FPV Library — discovery hooks
 
-Updated: 2026-12-27 14:13 UTC
+Updated: 2026-12-30 14:54 UTC
 
 ## Interesting (auto-flagged)
 
@@ -37,6 +37,7 @@ Updated: 2026-12-27 14:13 UTC
 | [RiteshKumarRay/ardudeck](https://github.com/RiteshKumarRay/ardudeck) | keep | 14.8 | gcs, osd, fc, tools | One GCS to rule them all. ArduPilot, Betaflight, iNav - all  |
 | [M-BSquared/CorvusGCS](https://github.com/M-BSquared/CorvusGCS) | keep | 14.7 | gcs, fc, tools | Offline-first ground control station for PX4 autonomous airc |
 | [kolabuzlu/MavGCS-Android](https://github.com/kolabuzlu/MavGCS-Android) | keep | 14.7 | gcs, link, fc | MavGCS Android - Ground Control Station for MAVLink |
+| [AprajitSarkar/esp32-c3-elrs-v4-receiver](https://github.com/AprajitSarkar/esp32-c3-elrs-v4-receiver) | keep | 14.6 | link, radio, fc, elrs | Chipless ExpressLRS (ELRS) v4 / 4.x 2.4 GHz receiver for ESP |
 | [wkumik/Digital-FPV-OSD-Tool](https://github.com/wkumik/Digital-FPV-OSD-Tool) | keep | 14.5 | osd, fc | MSP-OSD overlay tool for FPV DVR video — Betaflight / INAV / |
 | [Oleksii1221/PIDron](https://github.com/Oleksii1221/PIDron) | keep | 14.5 | fc, tools | Local desktop drone setup simulator and PID tuning workstati |
 | [alexricardo02/DIY-Drone-Project](https://github.com/alexricardo02/DIY-Drone-Project) | keep | 14.5 | fc | DIY quadcopter build combining a Pixhawk flight controller,  |
@@ -65,7 +66,6 @@ Updated: 2026-12-27 14:13 UTC
 | [SebGalina/betaflight-claude-skill](https://github.com/SebGalina/betaflight-claude-skill) | keep | 13.5 | fc, ai | Claude skill for Betaflight: FPV drone configuration, PID tu |
 | [flyspark015/FlySpark](https://github.com/flyspark015/FlySpark) | keep | 13.5 | fc | ⚡ FlySpark flight controllers, ESCs & firmware — Betaflight, |
 | [johnsontylu/PocketAeroTune-Android](https://github.com/johnsontylu/PocketAeroTune-Android) | keep | 13.5 | link, osd, fc | Offline Android companion app for Betaflight Blackbox MSPv2  |
-| [DroneBridge/ESP32](https://github.com/DroneBridge/ESP32) | keep | 13.4 | gcs, link, osd, fc | DroneBridge for ESP32. A secure & transparent telemetry link |
 
 ## Watch list (weak hook — review manually)
 
@@ -87,6 +87,7 @@ Updated: 2026-12-27 14:13 UTC
 | [RotorLabApp/rotorlab-design-math](https://github.com/RotorLabApp/rotorlab-design-math) | 3.9 | weak-hook |
 | [sailajasyam/uav-obstacle-avoidance-optical-flow](https://github.com/sailajasyam/uav-obstacle-avoidance-optical-flow) | 3.9 | weak-hook |
 | [ThunderFly-aerospace/TFPROBE01](https://github.com/ThunderFly-aerospace/TFPROBE01) | 3.9 | weak-hook |
+| [KindlyGentleman/bandung-vio-avl-poc](https://github.com/KindlyGentleman/bandung-vio-avl-poc) | 3.9 | weak-hook |
 | [cyrilknops/ez-wifibroadcast-osd-mah](https://github.com/cyrilknops/ez-wifibroadcast-osd-mah) | 3.8 | weak-hook |
 | [Kristians2324/MavLink-Bridge](https://github.com/Kristians2324/MavLink-Bridge) | 3.8 | weak-hook |
 | [gedxxe/AutonomousDrone](https://github.com/gedxxe/AutonomousDrone) | 3.8 | weak-hook |
@@ -110,4 +111,3 @@ Updated: 2026-12-27 14:13 UTC
 | [boris-gu/drone-api](https://github.com/boris-gu/drone-api) | 3.8 | weak-hook |
 | [Vaderplayz/3D-Environment-construction-for-PX4-drone-with-2D-lidar-and-obstacle-avoidance](https://github.com/Vaderplayz/3D-Environment-construction-for-PX4-drone-with-2D-lidar-and-obstacle-avoidance) | 3.8 | weak-hook |
 | [koesan/Python_Dronekit](https://github.com/koesan/Python_Dronekit) | 3.8 | weak-hook |
-| [sashakatne/FV_AHB2APB](https://github.com/sashakatne/FV_AHB2APB) | 3.8 | weak-hook |
